@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Ikigai Therapeutic &amp; Development Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ikigai: {
+                dark: "#0A363C",
+                teal: "#0F5C63",
+                light: "#F4F8F8",
+              },
+            },
+            fontFamily: {
+              sans: ["Inter", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="font-sans text-slate-800 bg-white antialiased">
+    <!-- Contact Section with Embedded Google Form -->
+    <section id="contact" class="py-20 bg-white">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span
+            class="text-ikigai-teal font-bold text-xs uppercase tracking-widest"
+            >Partner With Ikigai Today</span
+          >
+          <h2
+            class="text-3xl sm:text-4xl font-extrabold text-ikigai-dark mt-2 mb-4"
+          >
+            Let&rsquo;s build a healthier, more resilient workplace — together.
+          </h2>
+          <p class="text-slate-600">
+            Complete the enquiry form below to request a proposal, book a
+            workshop, or schedule a discovery call.
+          </p>
+        </div>
+
+        <div
+          class="bg-ikigai-light rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm"
+        >
+          <form id="enquiry-form" class="grid gap-4">
+            <label class="grid gap-2 text-sm font-semibold text-ikigai-dark">
+              Name
+              <input
+                class="rounded-xl border border-slate-200 bg-white px-4 py-3 font-normal"
+                name="name"
+                autocomplete="name"
+                required
+              />
+            </label>
+            <label class="grid gap-2 text-sm font-semibold text-ikigai-dark">
+              Email
+              <input
+                class="rounded-xl border border-slate-200 bg-white px-4 py-3 font-normal"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </label>
+            <label class="grid gap-2 text-sm font-semibold text-ikigai-dark">
+              Organisation
+              <input
+                class="rounded-xl border border-slate-200 bg-white px-4 py-3 font-normal"
+                name="organisation"
+                autocomplete="organization"
+              />
+            </label>
+            <label class="grid gap-2 text-sm font-semibold text-ikigai-dark">
+              What can we help with?
+              <select
+                class="rounded-xl border border-slate-200 bg-white px-4 py-3 font-normal"
+                name="service"
+              >
+                <option>Organisational wellbeing</option>
+                <option>Psychosocial support</option>
+                <option>Trauma-informed workplace solutions</option>
+                <option>Leadership development</option>
+                <option>Organisational consultancy</option>
+              </select>
+            </label>
+            <label class="grid gap-2 text-sm font-semibold text-ikigai-dark">
+              Message
+              <textarea
+                class="rounded-xl border border-slate-200 bg-white px-4 py-3 font-normal"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+            </label>
+            <button
+              type="submit"
+              class="inline-block w-fit rounded-full bg-ikigai-dark px-6 py-3 text-sm font-semibold text-white hover:bg-ikigai-teal transition"
+            >
+              Send Enquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <script>
+      document
+        .getElementById("enquiry-form")
+        .addEventListener("submit", (event) => {
+          event.preventDefault();
+          const form = new FormData(event.currentTarget);
+          const subject = encodeURIComponent(
+            `Website enquiry: ${form.get("service")}`,
+          );
+          const body = encodeURIComponent(
+            `Name: ${form.get("name")}\nEmail: ${form.get("email")}\nOrganisation: ${form.get("organisation") || "Not provided"}\nService: ${form.get("service")}\n\n${form.get("message")}`,
+          );
+          window.location.href = `mailto:ikigaitherapeutic@gmail.com?subject=${subject}&body=${body}`;
+        });
+    </script>
+  </body>
+</html>

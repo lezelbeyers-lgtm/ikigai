@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Ikigai Therapeutic & Development Agency | Organisational Wellbeing
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      :root {
+        --dark: #0a363c;
+        --teal: #0f5c63;
+        --sage: #53a882;
+        --gold: #e3b23c;
+        --light: #f4f8f8;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      a { color: inherit; text-decoration: none; }
+      button, input, textarea, select { font: inherit; }
+      .font-sans { font-family: Inter, system-ui, sans-serif; }
+      .text-slate-800 { color: #1e293b; }
+      .text-slate-100, .text-white { color: #fff; }
+      .text-slate-200 { color: #e2e8f0; }
+      .text-slate-300 { color: #cbd5e1; }
+      .text-slate-500 { color: #64748b; }
+      .text-slate-600 { color: #475569; }
+      .text-slate-700 { color: #334155; }
+      .text-ikigai-dark { color: var(--dark); }
+      .text-ikigai-teal { color: var(--teal); }
+      .text-ikigai-gold { color: var(--gold); }
+      .bg-white { background: #fff; }
+      .bg-ikigai-light { background: var(--light); }
+      .bg-ikigai-dark { background: var(--dark); }
+      .bg-ikigai-gold { background: var(--gold); }
+      .border-slate-100 { border-color: #f1f5f9; }
+      .border-slate-200 { border-color: #e2e8f0; }
+      .border-white\/10 { border-color: rgba(255,255,255,.1); }
+      .border-white\/40 { border-color: rgba(255,255,255,.4); }
+      .bg-white\/10 { background: rgba(255,255,255,.1); }
+      .bg-white\/95 { background: rgba(255,255,255,.95); }
+      .backdrop-blur { backdrop-filter: blur(10px); }
+      .antialiased { -webkit-font-smoothing: antialiased; }
+      .sticky { position: sticky; }
+      .relative { position: relative; }
+      .absolute { position: absolute; }
+      .inset-0 { inset: 0; }
+      .top-0 { top: 0; }
+      .z-10 { z-index: 10; }
+      .z-50 { z-index: 50; }
+      .overflow-hidden { overflow: hidden; }
+      .mx-auto { margin-left: auto; margin-right: auto; }
+      .mt-0\.5 { margin-top: .125rem; }
+      .mt-1 { margin-top: .25rem; }
+      .mt-2 { margin-top: .5rem; }
+      .mt-3 { margin-top: .75rem; }
+      .mt-4 { margin-top: 1rem; }
+      .mt-6 { margin-top: 1.5rem; }
+      .mb-2 { margin-bottom: .5rem; }
+      .mb-3 { margin-bottom: .75rem; }
+      .mb-4 { margin-bottom: 1rem; }
+      .mb-5 { margin-bottom: 1.25rem; }
+      .mb-6 { margin-bottom: 1.5rem; }
+      .mb-8 { margin-bottom: 2rem; }
+      .mb-10 { margin-bottom: 2.5rem; }
+      .mb-12 { margin-bottom: 3rem; }
+      .mb-14 { margin-bottom: 3.5rem; }
+      .h-20 { height: 5rem; }
+      .h-6 { height: 1.5rem; }
+      .h-10 { height: 2.5rem; }
+      .h-12 { height: 3rem; }
+      .w-6 { width: 1.5rem; }
+      .w-10 { width: 2.5rem; }
+      .w-12 { width: 3rem; }
+      .max-w-7xl { max-width: 80rem; }
+      .max-w-5xl { max-width: 64rem; }
+      .max-w-4xl { max-width: 56rem; }
+      .max-w-3xl { max-width: 48rem; }
+      .max-w-2xl { max-width: 42rem; }
+      .px-4 { padding-left: 1rem; padding-right: 1rem; }
+      .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+      .px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .px-7 { padding-left: 1.75rem; padding-right: 1.75rem; }
+      .px-8 { padding-left: 2rem; padding-right: 2rem; }
+      .py-1 { padding-top: .25rem; padding-bottom: .25rem; }
+      .py-1\.5 { padding-top: .375rem; padding-bottom: .375rem; }
+      .py-2 { padding-top: .5rem; padding-bottom: .5rem; }
+      .py-2\.5 { padding-top: .625rem; padding-bottom: .625rem; }
+      .py-3 { padding-top: .75rem; padding-bottom: .75rem; }
+      .py-3\.5 { padding-top: .875rem; padding-bottom: .875rem; }
+      .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+      .py-10 { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+      .py-16 { padding-top: 4rem; padding-bottom: 4rem; }
+      .py-20 { padding-top: 5rem; padding-bottom: 5rem; }
+      .p-2 { padding: .5rem; }
+      .p-3 { padding: .75rem; }
+      .p-4 { padding: 1rem; }
+      .p-6 { padding: 1.5rem; }
+      .p-7 { padding: 1.75rem; }
+      .p-8 { padding: 2rem; }
+      .pt-4 { padding-top: 1rem; }
+      .flex { display: flex; }
+      .grid { display: grid; }
+      .hidden { display: none; }
+      .block { display: block; }
+      .inline-block { display: inline-block; }
+      .items-center { align-items: center; }
+      .items-start { align-items: flex-start; }
+      .justify-between { justify-content: space-between; }
+      .justify-center { justify-content: center; }
+      .flex-col { flex-direction: column; }
+      .flex-wrap { flex-wrap: wrap; }
+      .gap-3 { gap: .75rem; }
+      .gap-4 { gap: 1rem; }
+      .gap-6 { gap: 1.5rem; }
+      .gap-8 { gap: 2rem; }
+      .gap-10 { gap: 2.5rem; }
+      .gap-12 { gap: 3rem; }
+      .space-y-2 > * + * { margin-top: .5rem; }
+      .space-y-3 > * + * { margin-top: .75rem; }
+      .space-y-4 > * + * { margin-top: 1rem; }
+      .shrink-0 { flex-shrink: 0; }
+      .rounded-lg { border-radius: .5rem; }
+      .rounded-xl { border-radius: .75rem; }
+      .rounded-2xl { border-radius: 1rem; }
+      .rounded-full { border-radius: 9999px; }
+      .border { border-width: 1px; border-style: solid; }
+      .border-t { border-top-width: 1px; border-top-style: solid; }
+      .border-b { border-bottom-width: 1px; border-bottom-style: solid; }
+      .shadow-sm { box-shadow: 0 1px 2px rgba(15,23,42,.08); }
+      .shadow-lg { box-shadow: 0 12px 24px rgba(10,54,60,.18); }
+      .shadow-md { box-shadow: 0 8px 18px rgba(15,92,99,.12); }
+      .text-center { text-align: center; }
+      .text-xs { font-size: .75rem; line-height: 1.25rem; }
+      .text-sm { font-size: .875rem; line-height: 1.4; }
+      .text-lg { font-size: 1.125rem; line-height: 1.7; }
+      .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+      .text-2xl { font-size: 1.5rem; line-height: 2rem; }
+      .text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+      .text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+      .text-5xl { font-size: 3rem; line-height: 1; }
+      .text-6xl { font-size: 3.75rem; line-height: 1; }
+      .text-\[11px\] { font-size: 11px; }
+      .font-light { font-weight: 300; }
+      .font-medium { font-weight: 500; }
+      .font-semibold { font-weight: 600; }
+      .font-bold { font-weight: 700; }
+      .font-extrabold { font-weight: 800; }
+      .italic { font-style: italic; }
+      .uppercase { text-transform: uppercase; }
+      .leading-none { line-height: 1; }
+      .leading-tight { line-height: 1.25; }
+      .leading-relaxed { line-height: 1.625; }
+      .tracking-tight { letter-spacing: -.025em; }
+      .tracking-widest { letter-spacing: .1em; }
+      .tracking-\[0\.25em\] { letter-spacing: .25em; }
+      .opacity-10 { opacity: .1; }
+      .transition { transition: all .2s ease; }
+      .hover\:shadow-md:hover { box-shadow: 0 8px 18px rgba(15,92,99,.12); }
+      .hover\:bg-slate-100:hover { background: #f1f5f9; }
+      .hover\:bg-ikigai-teal:hover { background: var(--teal); }
+      .hover\:bg-amber-400:hover { background: #fbbf24; }
+      .hover\:text-ikigai-teal:hover { color: var(--teal); }
+      .bg-gradient-to-br { background: linear-gradient(to bottom right, var(--dark), var(--teal)); }
+      .from-ikigai-dark { --dark: #0a363c; }
+      .via-ikigai-teal { --teal: #0f5c63; }
+      .to-ikigai-dark { --dark-end: #0a363c; }
+      .grid-cols-2 { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .grid-cols-3 { grid-template-columns: repeat(3,minmax(0,1fr)); }
+      .min-h-screen { min-height: 100vh; }
+      .contact-input {
+        width: 100%;
+        border: 1px solid #cbd5e1;
+        border-radius: .75rem;
+        background: #fff;
+        padding: .75rem 1rem;
+        color: #1e293b;
+        outline: none;
+      }
+      .contact-input:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(83,168,130,.18); }
+      .border-none { border: none; }
+      #mobile-menu { display: none; }
+      #mobile-menu:not(.hidden) { display: block; }
+      #menu-btn { display: inline-flex; align-items: center; justify-content: center; }
+      @media (min-width: 640px) {
+        .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+        .sm\:p-6 { padding: 1.5rem; }
+        .sm\:inline { display: inline; }
+        .sm\:text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+        .sm\:text-5xl { font-size: 3rem; line-height: 1; }
+        .sm\:grid-cols-3 { grid-template-columns: repeat(3,minmax(0,1fr)); }
+      }
+      @media (min-width: 768px) {
+        .md\:flex { display: flex; }
+        .md\:hidden { display: none; }
+        .md\:grid-cols-2 { grid-template-columns: repeat(2,minmax(0,1fr)); }
+        #menu-btn, #mobile-menu { display: none !important; }
+      }
+      @media (min-width: 1024px) {
+        .lg\:px-8 { padding-left: 2rem; padding-right: 2rem; }
+        .lg\:py-20 { padding-top: 5rem; padding-bottom: 5rem; }
+        .lg\:py-28 { padding-top: 7rem; padding-bottom: 7rem; }
+        .lg\:grid-cols-2 { grid-template-columns: repeat(2,minmax(0,1fr)); }
+        .lg\:grid-cols-3 { grid-template-columns: repeat(3,minmax(0,1fr)); }
+        .lg\:text-6xl { font-size: 3.75rem; line-height: 1; }
+      }
+    </style>
+  </head>
+  <body class="font-sans text-slate-800 bg-white antialiased">
+    <!-- Navigation -->
+    <header
+      class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between"
+      >
+        <a href="#top" class="flex items-center gap-3">
+          <!-- Simple SVG Logo Mark -->
+          <div
+            class="w-10 h-10 rounded-full bg-ikigai-dark flex items-center justify-center text-ikigai-gold font-bold text-xl"
+          >
+            I
+          </div>
+          <div>
+            <span
+              class="block text-xl font-extrabold text-ikigai-dark leading-none tracking-tight"
+              >Ikigai</span
+            >
+            <span
+              class="block text-[11px] font-medium text-ikigai-teal leading-tight"
+              >Therapeutic &amp; Development Agency (Pty) Ltd</span
+            >
+          </div>
+        </a>
+        <nav
+          class="hidden md:flex items-center gap-8 text-sm font-semibold text-ikigai-dark"
+        >
+          <a href="#about" class="hover:text-ikigai-teal transition">About</a>
+          <a href="#services" class="hover:text-ikigai-teal transition"
+            >Services</a
+          >
+          <a href="#flagship" class="hover:text-ikigai-teal transition"
+            >Flagship Programme</a
+          >
+          <a href="#why-us" class="hover:text-ikigai-teal transition"
+            >Why Ikigai</a
+          >
+          <a
+            href="#contact"
+            class="px-5 py-2.5 rounded-full bg-ikigai-gold text-ikigai-dark hover:bg-amber-400 transition shadow-sm"
+          >
+            Partner With Us
+          </a>
+        </nav>
+        <button
+          id="menu-btn"
+          class="md:hidden p-2 rounded-lg text-ikigai-dark hover:bg-slate-100"
+          aria-label="Toggle Menu"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white border-t border-slate-100 px-4 py-4 space-y-3 text-sm font-semibold text-ikigai-dark"
+      >
+        <a href="#about" class="block py-1 hover:text-ikigai-teal">About</a>
+        <a href="#services" class="block py-1 hover:text-ikigai-teal"
+          >Services</a
+        >
+        <a href="#flagship" class="block py-1 hover:text-ikigai-teal"
+          >Flagship Programme</a
+        >
+        <a href="#why-us" class="block py-1 hover:text-ikigai-teal"
+          >Why Ikigai</a
+        >
+        <a
+          href="#contact"
+          class="block text-center py-2.5 rounded-full bg-ikigai-gold text-ikigai-dark"
+          >Partner With Us</a
+        >
+      </div>
+    </header>
+    <!-- Hero Section -->
+    <section
+      id="top"
+      class="relative bg-gradient-to-br from-ikigai-dark via-ikigai-teal to-ikigai-dark text-white overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-ikigai-gold via-transparent to-transparent"
+      ></div>
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 relative z-10"
+      >
+        <div class="max-w-3xl">
+          <p
+            class="inline-block px-4 py-1.5 rounded-full bg-white/10 text-ikigai-gold text-xs font-bold uppercase tracking-widest mb-6"
+          >
+            Well People &bull; Healthy Teams &bull; Thriving Organisations
+          </p>
+          <h1
+            class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6"
+          >
+            Invest in People.<br />
+            <span class="text-ikigai-gold">Strengthen Performance.</span>
+          </h1>
+          <p
+            class="text-lg sm:text-xl text-slate-100 font-light italic mb-8 max-w-2xl"
+          >
+            Because resilient people build thriving organisations. A specialist
+            partner in organisational wellbeing, psychosocial development, and
+            leadership resilience in South Africa.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a
+              href="#contact"
+              class="px-7 py-3.5 rounded-full bg-ikigai-gold text-ikigai-dark font-bold hover:bg-amber-400 transition shadow-lg"
+            >
+              Book a Consultation
+            </a>
+            <a
+              href="#services"
+              class="px-7 py-3.5 rounded-full border border-white/40 text-white font-semibold hover:bg-white/10 transition"
+            >
+              Explore Service Catalogue
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About & Promise -->
+    <section id="about" class="py-16 lg:py-20 bg-ikigai-light">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <span
+              class="text-ikigai-teal font-bold text-xs uppercase tracking-widest"
+              >About Ikigai</span
+            >
+            <h2 class="text-3xl font-extrabold text-ikigai-dark mt-2 mb-4">
+              20+ Years of Social Work &amp; Psychosocial Expertise
+            </h2>
+            <p class="text-slate-600 leading-relaxed mb-4">
+              Ikigai Therapeutic &amp; Development Agency is a specialist
+              organisational wellbeing and psychosocial development consultancy,
+              blending over 20 years of professional social work expertise with
+              evidence-based practices to create healthier, more resilient, and
+              high-performing workplaces.
+            </p>
+            <p class="text-slate-600 leading-relaxed">
+              Our approach is people-centred, practical, and professionally
+              grounded—tailored specifically to real workplace challenges within
+              the South African context.
+            </p>
+          </div>
+          <div
+            class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100"
+          >
+            <h3 class="text-xl font-bold text-ikigai-dark mb-3">Our Promise</h3>
+            <p class="text-slate-600 leading-relaxed mb-6">
+              We partner with organisations to create work environments where
+              people feel valued, supported, and empowered — driving wellbeing,
+              productivity, and long-term success.
+            </p>
+            <div class="grid grid-cols-3 gap-3 text-center">
+              <div class="p-3 rounded-xl bg-ikigai-light">
+                <span class="block text-sm font-bold text-ikigai-dark"
+                  >Customised</span
+                >
+                <span class="block text-xs text-slate-500">Solutions</span>
+              </div>
+              <div class="p-3 rounded-xl bg-ikigai-light">
+                <span class="block text-sm font-bold text-ikigai-dark"
+                  >Evidence</span
+                >
+                <span class="block text-xs text-slate-500">Based</span>
+              </div>
+              <div class="p-3 rounded-xl bg-ikigai-light">
+                <span class="block text-sm font-bold text-ikigai-dark"
+                  >South Africa</span
+                >
+                <span class="block text-xs text-slate-500">Context</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Commercial Offering / Service Catalogue -->
+    <section id="services" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span
+            class="text-ikigai-teal font-bold text-xs uppercase tracking-widest"
+            >Our Commercial Offering</span
+          >
+          <h2
+            class="text-3xl sm:text-4xl font-extrabold text-ikigai-dark mt-2 mb-4"
+          >
+            Service Catalogue
+          </h2>
+          <p class="text-slate-600">
+            A holistic, evidence-informed approach to organisational wellbeing,
+            psychosocial development, and leadership. Indicative pricing shown
+            in ZAR.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Service 1 -->
+          <div
+            class="flex flex-col justify-between p-7 rounded-2xl bg-ikigai-light border border-slate-100 hover:shadow-md transition"
+          >
+            <div>
+              <div
+                class="w-12 h-12 rounded-xl bg-ikigai-dark text-ikigai-gold flex items-center justify-center font-bold text-lg mb-5"
+              >
+                01
+              </div>
+              <h3 class="text-xl font-bold text-ikigai-dark mb-1">
+                Organisational Wellbeing Programmes
+              </h3>
+              <p class="text-sm font-semibold text-ikigai-teal italic mb-3">
+                Healthy people. Productive teams.
+              </p>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                Build a supportive, resilient, and mentally healthy workplace
+                through targeted wellbeing initiatives.
+              </p>
+            </div>
+            <div
+              class="pt-4 border-t border-slate-200 flex items-center justify-between"
+            >
+              <span class="text-xs font-semibold uppercase text-slate-500"
+                >Indicative Pricing</span
+              >
+              <span class="text-sm font-extrabold text-ikigai-dark"
+                >R15 000 – R40 000
+                <span class="font-normal text-xs text-slate-500"
+                  >/ programme</span
+                ></span
+              >
+            </div>
+          </div>
+          <!-- Service 2 -->
+          <div
+            class="flex flex-col justify-between p-7 rounded-2xl bg-ikigai-light border border-slate-100 hover:shadow-md transition"
+          >
+            <div>
+              <div
+                class="w-12 h-12 rounded-xl bg-ikigai-dark text-ikigai-gold flex items-center justify-center font-bold text-lg mb-5"
+              >
+                02
+              </div>
+              <h3 class="text-xl font-bold text-ikigai-dark mb-1">
+                Psychosocial Support &amp; Interventions
+              </h3>
+              <p class="text-sm font-semibold text-ikigai-teal italic mb-3">
+                Understand. Support. Grow.
+              </p>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                Professional psychosocial assessments, counselling, and support
+                within scope to equip employees to thrive.
+              </p>
+            </div>
+            <div
+              class="pt-4 border-t border-slate-200 flex items-center justify-between"
+            >
+              <span class="text-xs font-semibold uppercase text-slate-500"
+                >Indicative Pricing</span
+              >
+              <span class="text-sm font-extrabold text-ikigai-dark"
+                >R1 500 – R2 500
+                <span class="font-normal text-xs text-slate-500"
+                  >/ session</span
+                ></span
+              >
+            </div>
+          </div>
+          <!-- Service 3 -->
+          <div
+            class="flex flex-col justify-between p-7 rounded-2xl bg-ikigai-light border border-slate-100 hover:shadow-md transition"
+          >
+            <div>
+              <div
+                class="w-12 h-12 rounded-xl bg-ikigai-dark text-ikigai-gold flex items-center justify-center font-bold text-lg mb-5"
+              >
+                03
+              </div>
+              <h3 class="text-xl font-bold text-ikigai-dark mb-1">
+                Trauma-Informed Workplace Solutions
+              </h3>
+              <p class="text-sm font-semibold text-ikigai-teal italic mb-3">
+                Heal. Rebuild. Thrive.
+              </p>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                Equip your team to understand, respond, and create safe
+                environments for individuals affected by trauma.
+              </p>
+            </div>
+            <div
+              class="pt-4 border-t border-slate-200 flex items-center justify-between"
+            >
+              <span class="text-xs font-semibold uppercase text-slate-500"
+                >Indicative Pricing</span
+              >
+              <span class="text-sm font-extrabold text-ikigai-dark"
+                >R15 000 – R45 000
+                <span class="font-normal text-xs text-slate-500"
+                  >/ workshop</span
+                ></span
+              >
+            </div>
+          </div>
+          <!-- Service 4 -->
+          <div
+            class="flex flex-col justify-between p-7 rounded-2xl bg-ikigai-light border border-slate-100 hover:shadow-md transition"
+          >
+            <div>
+              <div
+                class="w-12 h-12 rounded-xl bg-ikigai-dark text-ikigai-gold flex items-center justify-center font-bold text-lg mb-5"
+              >
+                04
+              </div>
+              <h3 class="text-xl font-bold text-ikigai-dark mb-1">
+                Leadership Resilience &amp; Development
+              </h3>
+              <p class="text-sm font-semibold text-ikigai-teal italic mb-3">
+                Lead with empathy. Inspire with purpose.
+              </p>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                Develop confident, emotionally intelligent, and psychologically
+                safe leaders and high-performing teams.
+              </p>
+            </div>
+            <div
+              class="pt-4 border-t border-slate-200 flex items-center justify-between"
+            >
+              <span class="text-xs font-semibold uppercase text-slate-500"
+                >Indicative Pricing</span
+              >
+              <span class="text-sm font-extrabold text-ikigai-dark"
+                >R18 000 – R60 000
+                <span class="font-normal text-xs text-slate-500"
+                  >/ programme</span
+                ></span
+              >
+            </div>
+          </div>
+          <!-- Service 5 -->
+          <div
+            class="flex flex-col justify-between p-7 rounded-2xl bg-ikigai-light border border-slate-100 hover:shadow-md transition"
+          >
+            <div>
+              <div
+                class="w-12 h-12 rounded-xl bg-ikigai-dark text-ikigai-gold flex items-center justify-center font-bold text-lg mb-5"
+              >
+                05
+              </div>
+              <h3 class="text-xl font-bold text-ikigai-dark mb-1">
+                Organisational Psychosocial Consultancy
+              </h3>
+              <p class="text-sm font-semibold text-ikigai-teal italic mb-3">
+                Strategic insight. Lasting impact.
+              </p>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                Strategic advisory, needs assessments, policy support, and
+                bespoke solutions for organisational change.
+              </p>
+            </div>
+            <div
+              class="pt-4 border-t border-slate-200 flex items-center justify-between"
+            >
+              <span class="text-xs font-semibold uppercase text-slate-500"
+                >Indicative Pricing</span
+              >
+              <span class="text-sm font-extrabold text-ikigai-dark"
+                >R20 000 – R80 000
+                <span class="font-normal text-xs text-slate-500"
+                  >/ project</span
+                ></span
+              >
+            </div>
+          </div>
+          <!-- Custom Proposal CTA Card -->
+          <div
+            class="flex flex-col justify-center p-7 rounded-2xl bg-ikigai-dark text-white"
+          >
+            <h3 class="text-xl font-bold mb-2">Need a Tailored Proposal?</h3>
+            <p class="text-slate-200 text-sm leading-relaxed mb-6">
+              Every organisation is unique. Let us design a customised
+              intervention that aligns with your team size, sector, and budget.
+            </p>
+            <a
+              href="#contact"
+              class="inline-block text-center px-6 py-3 rounded-full bg-ikigai-gold text-ikigai-dark font-bold hover:bg-amber-400 transition"
+            >
+              Request a Quote
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Flagship Programme -->
+    <section
+      id="flagship"
+      class="py-20 bg-gradient-to-br from-ikigai-dark to-ikigai-teal text-white"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl">
+          <span
+            class="inline-block px-4 py-1 rounded-full bg-ikigai-gold text-ikigai-dark text-xs font-extrabold uppercase tracking-widest mb-4"
+          >
+            Flagship Programme
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold mb-3">
+            Leading Resilient Teams
+          </h2>
+          <p class="text-lg text-ikigai-gold italic mb-6">
+            Build stronger teams. Lead with confidence.
+          </p>
+          <p class="text-slate-100 leading-relaxed mb-10">
+            A practical, engaging leadership development programme designed for
+            managers, supervisors, and team leaders. It equips leaders with the
+            skills to lead with empathy, build psychological safety, and create
+            resilient, high-performing teams — even in challenging times.
+          </p>
+          <div class="grid sm:grid-cols-3 gap-6 mb-10">
+            <div
+              class="bg-white/10 backdrop-blur rounded-2xl p-6 border border-white/10"
+            >
+              <h3 class="font-bold text-ikigai-gold mb-3">Key Outcomes</h3>
+              <ul class="space-y-2 text-sm text-slate-100">
+                <li>&#10003; Lead with emotional intelligence</li>
+                <li>&#10003; Build psychological safety</li>
+                <li>&#10003; Manage stress and conflict</li>
+                <li>&#10003; Strengthen team resilience</li>
+                <li>&#10003; Drive sustainable performance</li>
+              </ul>
+            </div>
+            <div
+              class="bg-white/10 backdrop-blur rounded-2xl p-6 border border-white/10"
+            >
+              <h3 class="font-bold text-ikigai-gold mb-3">Programme Format</h3>
+              <ul class="space-y-2 text-sm text-slate-100">
+                <li>&#9733; 2.5-Hour Masterclass</li>
+                <li>&#9733; Half-Day Workshop</li>
+                <li>&#9733; Six-Module Programme (Over 6–8 Weeks)</li>
+              </ul>
+            </div>
+            <div
+              class="bg-white/10 backdrop-blur rounded-2xl p-6 border border-white/10"
+            >
+              <h3 class="font-bold text-ikigai-gold mb-3">Ideal For</h3>
+              <ul class="space-y-2 text-sm text-slate-100">
+                <li>&bull; Middle Managers &amp; Supervisors</li>
+                <li>&bull; Leadership Teams</li>
+                <li>
+                  &bull; High-Pressure Work Environments (Healthcare, Corporate,
+                  Public Sector)
+                </li>
+              </ul>
+            </div>
+          </div>
+          <a
+            href="#contact"
+            class="inline-block px-8 py-3.5 rounded-full bg-ikigai-gold text-ikigai-dark font-bold hover:bg-amber-400 transition shadow-lg"
+          >
+            Book Your Programme Today
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- Why Choose Ikigai & Who We Serve -->
+    <section id="why-us" class="py-20 bg-ikigai-light">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12"
+      >
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-ikigai-dark mb-6">
+            Why Choose Ikigai?
+          </h2>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <span
+                class="w-6 h-6 rounded-full bg-ikigai-gold text-ikigai-dark font-bold text-xs flex items-center justify-center shrink-0 mt-0.5"
+                >&#10003;</span
+              >
+              <span class="text-slate-700"
+                >20+ years of social work and psychosocial expertise</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <span
+                class="w-6 h-6 rounded-full bg-ikigai-gold text-ikigai-dark font-bold text-xs flex items-center justify-center shrink-0 mt-0.5"
+                >&#10003;</span
+              >
+              <span class="text-slate-700"
+                >A unique blend of therapeutic and organisational insight</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <span
+                class="w-6 h-6 rounded-full bg-ikigai-gold text-ikigai-dark font-bold text-xs flex items-center justify-center shrink-0 mt-0.5"
+                >&#10003;</span
+              >
+              <span class="text-slate-700"
+                >Practical, solution-focused, and people-centred approach</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <span
+                class="w-6 h-6 rounded-full bg-ikigai-gold text-ikigai-dark font-bold text-xs flex items-center justify-center shrink-0 mt-0.5"
+                >&#10003;</span
+              >
+              <span class="text-slate-700"
+                >Customised programmes for real workplace challenges</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <span
+                class="w-6 h-6 rounded-full bg-ikigai-gold text-ikigai-dark font-bold text-xs flex items-center justify-center shrink-0 mt-0.5"
+                >&#10003;</span
+              >
+              <span class="text-slate-700"
+                >A trusted partner in building resilient, high-performing
+                organisations</span
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-ikigai-dark mb-6">
+            Who We Serve
+          </h2>
+          <div class="grid grid-cols-2 gap-4">
+            <div
+              class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100"
+            >
+              <h3 class="font-bold text-ikigai-dark">
+                Corporate Organisations
+              </h3>
+              <p class="text-xs text-slate-500 mt-1">
+                Resilient teams &amp; leadership culture.
+              </p>
+            </div>
+            <div
+              class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100"
+            >
+              <h3 class="font-bold text-ikigai-dark">
+                Healthcare &amp; Public Sector
+              </h3>
+              <p class="text-xs text-slate-500 mt-1">
+                Trauma-informed &amp; burnout prevention.
+              </p>
+            </div>
+            <div
+              class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100"
+            >
+              <h3 class="font-bold text-ikigai-dark">
+                Education &amp; Training
+              </h3>
+              <p class="text-xs text-slate-500 mt-1">
+                Psychosocial support for educators.
+              </p>
+            </div>
+            <div
+              class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100"
+            >
+              <h3 class="font-bold text-ikigai-dark">NGOs &amp; NPOs</h3>
+              <p class="text-xs text-slate-500 mt-1">
+                Sustainable care for frontline staff.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section with Embedded Google Form -->
+    <section id="contact" class="py-20 bg-white">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span
+            class="text-ikigai-teal font-bold text-xs uppercase tracking-widest"
+            >Partner With Ikigai Today</span
+          >
+          <h2
+            class="text-3xl sm:text-4xl font-extrabold text-ikigai-dark mt-2 mb-4"
+          >
+            Let&rsquo;s build a healthier, more resilient workplace — together.
+          </h2>
+          <p class="text-slate-600 mb-6">
+            Complete the enquiry form below to request a proposal, book a
+            workshop, or schedule a discovery call.
+          </p>
+          <div
+            class="flex flex-wrap items-center justify-center gap-6 text-sm font-semibold text-ikigai-dark"
+          >
+            <a
+              href="mailto:ikigaitherapeutic@gmail.com"
+              class="hover:text-ikigai-teal transition"
+            >
+              &#9993; ikigaitherapeutic@gmail.com
+            </a>
+            <span class="hidden sm:inline text-slate-300">|</span>
+            <span>in Ikigai Therapeutic &amp; Development Agency</span>
+          </div>
+        </div>
+        <form
+          id="enquiry-form"
+          class="bg-ikigai-light rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm"
+        >
+          <div class="grid md:grid-cols-2 gap-4">
+            <label>
+              <span class="block text-sm font-semibold text-ikigai-dark mb-2">Name</span>
+              <input class="contact-input" name="name" required autocomplete="name" />
+            </label>
+            <label>
+              <span class="block text-sm font-semibold text-ikigai-dark mb-2">Email</span>
+              <input class="contact-input" name="email" type="email" required autocomplete="email" />
+            </label>
+            <label>
+              <span class="block text-sm font-semibold text-ikigai-dark mb-2">Organisation</span>
+              <input class="contact-input" name="organisation" autocomplete="organization" />
+            </label>
+            <label>
+              <span class="block text-sm font-semibold text-ikigai-dark mb-2">What can we help with?</span>
+              <select class="contact-input" name="service">
+                <option>Organisational wellbeing</option>
+                <option>Psychosocial support</option>
+                <option>Trauma-informed workplace solutions</option>
+                <option>Leadership development</option>
+                <option>Organisational consultancy</option>
+              </select>
+            </label>
+          </div>
+          <label class="block mt-4">
+            <span class="block text-sm font-semibold text-ikigai-dark mb-2">Message</span>
+            <textarea class="contact-input" name="message" rows="5" required></textarea>
+          </label>
+          <button
+            type="submit"
+            class="mt-6 px-7 py-3.5 rounded-full bg-ikigai-dark text-white font-bold border-none hover:bg-ikigai-teal transition"
+          >
+            Send Enquiry
+          </button>
+        </form>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-ikigai-dark text-slate-300 py-10 text-center">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p
+          class="text-xs font-bold tracking-[0.25em] text-ikigai-gold uppercase mb-3"
+        >
+          Wellbeing &nbsp;|&nbsp; Resilience &nbsp;|&nbsp; Leadership
+          &nbsp;|&nbsp; Transformation
+        </p>
+        <p class="text-sm">
+          &copy; 2026 Ikigai Therapeutic &amp; Development Agency (Pty) Ltd. All
+          rights reserved.
+        </p>
+      </div>
+    </footer>
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+      document.querySelectorAll("#mobile-menu a").forEach((link) => {
+        link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+      });
+      document.getElementById("enquiry-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const form = new FormData(event.currentTarget);
+        const subject = encodeURIComponent(`Website enquiry: ${form.get("service")}`);
+        const body = encodeURIComponent(
+          `Name: ${form.get("name")}\nEmail: ${form.get("email")}\nOrganisation: ${form.get("organisation") || "Not provided"}\nService: ${form.get("service")}\n\n${form.get("message")}`,
+        );
+        window.location.href = `mailto:ikigaitherapeutic@gmail.com?subject=${subject}&body=${body}`;
+      });
+    </script>
+  </body>
+</html>
